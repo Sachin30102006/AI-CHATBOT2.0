@@ -1,0 +1,4 @@
+src/backend/.venv/
+src/backend/.venv/
+src/backend/chroma_db/
+src/backend/data/
